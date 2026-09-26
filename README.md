@@ -14,6 +14,41 @@ Backend Developer | Spring Boot | Java | FastAPI | PostgreSQL
 <img src="https://komarev.com/ghpvc/?username=Ashu8083&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
+
+ ## Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=spring" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=kotlin" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=python" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=fastapi" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=postgres" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=redis" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=kafka" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=docker" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=firebase" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=prometheus" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=grafana" width="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=loki" width="55" />
+</p>
+ 
+ 
+
+
+ 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=900&lines=🚀+Backend+Developer;☕+Java+%7C+🍃+Spring+Boot;⚡+FastAPI+%7C+🐘+PostgreSQL;🔴+Redis+%7C+📨+Kafka;🐳+Docker+%7C+⚙️+CI%2FCD;📡+REST+APIs+%7C+🚀+Microservices" />
 </p>
@@ -58,33 +93,6 @@ Features
 - Leave
 - Authentication
 - RBAC
-
-##Tech Stack
-
- ## Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=spring" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=kotlin" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=python" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=fastapi" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postgres" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=redis" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=kafka" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=docker" width="55" />
-</p>
-
- 
- 
 
 
 ### 🌐 Contact Me
