@@ -1,170 +1,98 @@
+<div align="center">
+  <a href="https://github.com/Ashu8083">
+    <img src="assets/github-cover.svg" width="100%" alt="Asutosh Gouda — Animated Sunset Valley GitHub Cover" />
+  </a>
+
+  <br /><br />
+
+  <h1 align="center">Asutosh Gouda</h1>
+
+  <p align="center">
+    <strong>Backend Architect &nbsp;·&nbsp; Python (FastAPI) &nbsp;·&nbsp; Java 17 (Spring Boot 3) &nbsp;·&nbsp; Distributed Systems</strong>
+    <br />
+    <sub>Bengaluru, India &nbsp;·&nbsp; 1+ Yr Production Systems &nbsp;·&nbsp; 45+ Live REST APIs</sub>
+  </p>
+
+  <p align="center">
+    <a href="https://www.linkedin.com/in/asutosh-gouda">
+      <img src="https://img.shields.io/badge/LinkedIn-0A84FF?style=for-the-badge&logo=linkedin&logoColor=white" height="32" alt="LinkedIn" />
+    </a>
+    &nbsp;
+    <a href="https://leetcode.com/u/asutosh_83/">
+      <img src="https://img.shields.io/badge/LeetCode-FF9F0A?style=for-the-badge&logo=leetcode&logoColor=111111" height="32" alt="LeetCode" />
+    </a>
+    &nbsp;
+    <a href="mailto:asutosh.gouda22@gmail.com">
+      <img src="https://img.shields.io/badge/Email-BF5AF2?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Email" />
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="#-overview"><code>Overview</code></a> &nbsp;·&nbsp;
+    <a href="#-experience"><code>Experience</code></a> &nbsp;·&nbsp;
+    <a href="#-featured-systems"><code>Projects</code></a> &nbsp;·&nbsp;
+    <a href="#-tech-stack--education"><code>Tech Stack</code></a> &nbsp;·&nbsp;
+    <a href="#-connect"><code>Contact</code></a>
+  </p>
+</div>
+
+<br />
+
+<a id="-overview"></a>
 <p align="center">
- <img src="assets/github-cover.svg" width="1200">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/section-overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/section-overview-light.svg" />
+    <img src="assets/ui/section-overview-dark.svg" width="100%" alt="Section 01 Overview: 45+ Production APIs, Zero-Downtime Cutover, Kafka + Redis GEO, FastAPI RBAC Code Window" />
+  </picture>
 </p>
 
-<h1 align="center">
-Hi 👋, I'm Ashutosh Gouda
-</h1>
+<br />
 
-<h3 align="center">
-Backend Developer | Spring Boot | Java | FastAPI | PostgreSQL
-</h3>
-
+<a id="-experience"></a>
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=Ashu8083&label=Profile%20Views&color=0e75b6&style=flat" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/section-experience-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/section-experience-light.svg" />
+    <img src="assets/ui/section-experience-dark.svg" width="100%" alt="Section 02 Work Experience at Runamarga Private Limited: HRMS Core Platform and CRM Migration" />
+  </picture>
 </p>
 
+<br />
 
- ## Technologies
-
+<a id="-featured-systems"></a>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=spring" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=kotlin" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=python" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=fastapi" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=postgres" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=redis" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=kafka" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=docker" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=firebase" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=prometheus" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=grafana" width="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=loki" width="55" />
-</p>
- 
- 
-
-
- 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=900&lines=🚀+Backend+Developer;☕+Java+%7C+🍃+Spring+Boot;⚡+FastAPI+%7C+🐘+PostgreSQL;🔴+Redis+%7C+📨+Kafka;🐳+Docker+%7C+⚙️+CI%2FCD;📡+REST+APIs+%7C+🚀+Microservices" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/section-projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/section-projects-light.svg" />
+    <img src="assets/ui/section-projects-dark.svg" width="100%" alt="Section 03 Featured Systems: DashMate Topology, SmartBite AI Bio-Label Scanner, AI Avatar Teacher" />
+  </picture>
 </p>
 
+<br />
 
-
-### 🚀 About Me
-
-- 🔭 Currently working on **DashMate**
-- 💼 Backend Developer at **Runamarga Private Limited**
-- 🌱 Learning **AWS, DevOps, React**
-- 💬 Ask me about **Spring Boot, Java, FastAPI**
-- ⚡ Passionate about **Backend Architecture** and **Scalable Systems**
-
----
-
-
-### Project 
-
-#### 🚀 Featured Projects
-
-### DashMate
-🚚 Delivery Management Platform
-
-Tech:
-Spring Boot • PostgreSQL • Redis • Kafka
-
-Features
-- JWT Authentication
-- Live Order Tracking
-- Role-Based Access Control
-- Docker Deployment 
-
-### HRMS
-
-Production HR Management System
-Tech
-FastAPI • PostgreSQL • Redis
-Features
-- 45+ REST APIs
-- Attendance
-- Leave
-- Authentication
-- RBAC
-
-
-### 🌐 Contact Me
-Contact
-
+<a id="-tech-stack--education"></a>
 <p align="center">
-<a href="https://www.linkedin.com/in/asutosh-gouda">
-  <img
-    src="https://img.shields.io/badge/LinkedIn-161616?style=for-the-badge&logo=linkedin&logoColor=white"
-    height="42"
-    style="border: 1px solid #6e6e73; border-radius: 8px;"
-  />
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://leetcode.com/u/asutosh_83/">
-  <img
-    src="https://img.shields.io/badge/LeetCode-161616?style=for-the-badge&logo=leetcode&logoColor=white"
-    height="42"
-    style="border: 1px solid #d2d2d7; border-radius: 8px;"
-  />
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:asutosh.gouda22@gmail.com">
-  <img
-    src="https://img.shields.io/badge/Email-161616?style=for-the-badge&logo=gmail&logoColor=white"
-    height="42"
-    style="border: 1px solid #6e6e73; border-radius: 8px;"
-  />
-</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/section-skills-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/section-skills-light.svg" />
+    <img src="assets/ui/section-skills-dark.svg" width="100%" alt="Section 04 Technical Loadout and Education: B.Tech CSE GIET University and 2nd Place AI Hackathon" />
+  </picture>
 </p>
 
-
-## GitHub
-
-<!-- Profile Overview -->
 <p align="center">
-<img
-    src="https://streak-stats.demolab.com/?user=Ashu8083&theme=transparent&hide_border=true"
-    width="70%"
-  />
-  
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,python,fastapi,postgres,redis,kafka,docker,firebase,prometheus,grafana,loki" height="42" alt="Tech Stack Icon Dock" />
 </p>
- 
 
-<br>
+<br />
 
-<!-- GitHub Analytics -->
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Ashu8083&theme=github_dark&utcOffset=5.5"
-        width="100%"
-      />
-    </td>
-    <td align="center" width="50%">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ashu8083&theme=github_dark"
-        width="100%"
-      />
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" width="50%">
-      <img
-        src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Ashu8083&theme=github_dark"
-        width="100%"
-      />
-    </td>
-    <td align="center" width="50%">
-    </td>
-  </tr>
-</table>
-
+<a id="-connect"></a>
+<p align="center">
+  <a href="mailto:asutosh.gouda22@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/ui/section-contact-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/ui/section-contact-light.svg" />
+      <img src="assets/ui/section-contact-dark.svg" width="100%" alt="Direct Contact: asutosh.gouda22@gmail.com · LinkedIn · GitHub" />
+    </picture>
+  </a>
+</p>
